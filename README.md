@@ -2,7 +2,7 @@
 
 <h1 align="center">POS For You</h1>
 
-<p align="center">A complete point-of-sale platform for cafés and restaurants, from the QR code on the table to the end-of-day report.</p>
+<p align="center">A point-of-sale platform for cafés and restaurants, from the QR code on the table to the end-of-day report.</p>
 
 <p align="center">
 <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white">
@@ -96,7 +96,7 @@ The project is a single TypeScript repository. The web app, the API and the data
 <summary><b>Keeping each business's data separate</b></summary>
 <br>
 
-Many businesses share one database. Every tenant table has a required business ID with no default value, so a query that forgets it fails instead of saving to the wrong place. Composite foreign keys also stop records of two businesses from being linked.
+Many businesses share one database. Every tenant table has a required business ID with no default value, so saving a new record without one fails. Composite foreign keys stop records of two businesses from being linked, and isolation tests try to reach one business from another.
 </details>
 
 <details open>
